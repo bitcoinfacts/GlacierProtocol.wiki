@@ -2,6 +2,10 @@ Note: If using WSL2, run:
 ```
 sudo /etc/init.d/dbus start
 ```
+This will get rid of this error, which is caused by zbarimg:
+```
+Connection Error (Failed to connect to socket /var/run/dbus/system_bus_socket: No such file or directory)
+```
 Run deposit script:
 ```
 ./glacierscript.py create-deposit-data -m 2 -n 4 --p2wsh --testnet=18332
