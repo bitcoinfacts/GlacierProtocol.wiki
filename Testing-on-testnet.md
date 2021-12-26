@@ -25,10 +25,12 @@ Redemption script:
 Send 0.001 to testnet cold storage address:
 e.g. use: https://testnet-faucet.mempool.co/
 Amount: 0.001
-Output TxID: 2d30657c83853a29d91876b61f46f23e63e8311d185a60e0f06e94ec898a0141
+Output TxID: `2d30657c83853a29d91876b61f46f23e63e8311d185a60e0f06e94ec898a0141`
 
 Withdrawal steps:
+```
 UTXO: 2d30657c83853a29d91876b61f46f23e63e8311d185a60e0f06e94ec898a0141
+```
 
 stop bitcoind:
 bitcoin-cli -testnet -rpcport=18332 -datadir=/root/bitcoin-test-data stop
