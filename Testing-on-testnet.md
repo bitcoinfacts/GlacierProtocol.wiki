@@ -1,5 +1,7 @@
 Run deposit script:
+```
 ./glacierscript.py create-deposit-data -m 2 -n 4 --p2wsh --testnet=18332
+```
 
 Sample Output:
 
