@@ -1,3 +1,4 @@
+Note: If using WSL2, run `sudo /etc/init.d/dbus start`
 Run deposit script:
 ```
 ./glacierscript.py create-deposit-data -m 2 -n 4 --p2wsh --testnet=18332
