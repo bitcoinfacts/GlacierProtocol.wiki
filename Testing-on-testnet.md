@@ -37,7 +37,8 @@ https://onlinenumbertools.com/generate-random-numbers
 ```
 Run deposit script:
 ```
-./glacierscript.py create-deposit-data -m 2 -n 4 --p2wsh --testnet=18332
+cd ~
+./GlacierProtocol/glacierscript.py create-deposit-data -m 2 -n 4 --p2wsh --testnet=18332
 ```
 
 Sample Output:
@@ -86,7 +87,7 @@ Sample raw transaction:
 Create destination address:
 62 random dice: 32435152621512153431655345114115644535514231346114441646213463
 ```
-./glacierscript.py entropy --num-keys 1
+./GlacierProtocol/glacierscript.py entropy --num-keys 1
 ```
 Computer entropy #1: 5748 0f8a 7097 ba8b b53e 8d71 6079 071f 46e9 47cb
 ```
@@ -107,7 +108,7 @@ Redemption script:
 
 Construct transaction:
 ```
-./glacierscript.py create-withdrawal-data --testnet=18332
+./GlacierProtocol/glacierscript.py create-withdrawal-data --testnet=18332
 ```
 
 Output:
