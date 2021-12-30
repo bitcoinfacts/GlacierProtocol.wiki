@@ -6,6 +6,35 @@ This will get rid of this error, which is caused by zbarimg:
 ```
 Connection Error (Failed to connect to socket /var/run/dbus/system_bus_socket: No such file or directory)
 ```
+Create bitcoin test data directory:
+```
+mkdir /root/bitcon-test-data
+```
+stop bitcoind:
+```
+bitcoin-cli -testnet -rpcport=18332 -datadir=/root/bitcoin-test-data stop
+pkill bitcoind
+```
+start bitcoind:
+```
+bitcoind -testnet -datadir=/root/bitcoin-test-data -daemon -txindex=1
+```
+make sure it's working:
+```
+tail -f /root/bitcoin-test-data/testnet3/debug.log
+```
+make sure it's synched:
+```
+bitcoin-cli -testnet -rpcport=18332 -datadir=/root/bitcoin-test-data getblockcount
+```
+Run entropy script:
+```
+./glacierscript.py entropy --num-keys 4
+```
+Generate dice numbers for testing purposes (don't use this method for real money):
+```
+https://onlinenumbertools.com/generate-random-numbers
+```
 Run deposit script:
 ```
 ./glacierscript.py create-deposit-data -m 2 -n 4 --p2wsh --testnet=18332
@@ -39,21 +68,6 @@ Withdrawal steps:
 ```
 UTXO: 2d30657c83853a29d91876b61f46f23e63e8311d185a60e0f06e94ec898a0141
 ```
-
-stop bitcoind:
-```
-bitcoin-cli -testnet -rpcport=18332 -datadir=/root/bitcoin-test-data stop
-```
-start bitcoind:
-```
-bitcoind -testnet -datadir=/root/bitcoin-test-data -daemon -txindex=1
-```
-
-make sure it's synched:
-```
-bitcoin-cli -testnet -rpcport=18332 -datadir=/root/bitcoin-test-data getblockcount
-```
-
 get UTXOs from cold storage address:
 ```
 bitcoin-cli -testnet -rpcport=18332 -datadir=/root/bitcoin-test-data scantxoutset start '["addr(tb1q3s8qg5ddnsc439463tf542ldkeq0m33cj454s4nr6xv2jvraqhvq68423a)"]'
