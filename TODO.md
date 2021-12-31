@@ -1,0 +1,4 @@
+- Better PDF formatting:
+  - Page numbers are missing from the TOC.
+  - Ensure all tooltips are available in printed PDF.
+  - Font size/style is weird compared to v0.91
