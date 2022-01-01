@@ -1,3 +1,0 @@
-- Better PDF formatting:
-  - Page numbers are missing from the TOC.
-  - Font size/style is weird compared to v0.91
