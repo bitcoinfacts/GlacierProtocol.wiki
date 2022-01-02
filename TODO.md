@@ -1,1 +1,2 @@
 - Document version with Linux only (no Windows, no macOS) for reduced size
+- Typos
