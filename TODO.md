@@ -1,6 +1,2 @@
-- Change "Alpha" to "Beta".
-- Change Twitter link
-- Change website link in README and across the doc.
 - Typos
 - Add release notes
-- Add design documents to generated PDF
