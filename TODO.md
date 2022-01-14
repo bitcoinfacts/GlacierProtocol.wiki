@@ -1,3 +1,2 @@
 - Typos
-- Add SHA check for deb packages
 - Add release notes
