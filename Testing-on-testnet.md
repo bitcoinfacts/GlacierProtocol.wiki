@@ -15,6 +15,10 @@ stop bitcoind:
 bitcoin-cli -testnet -rpcport=18332 -datadir=/root/bitcoin-test-data stop
 pkill bitcoind
 ```
+Make sure it's dead:
+```
+ps -ef | grep bitcoin
+```
 start bitcoind:
 ```
 bitcoind -testnet -datadir=/root/bitcoin-test-data -daemon -txindex=1
