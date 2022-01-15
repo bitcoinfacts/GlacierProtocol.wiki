@@ -1,2 +1,3 @@
 - Typos
 - Add release notes
+- Less reliance on online tools such as http://goqr.me
